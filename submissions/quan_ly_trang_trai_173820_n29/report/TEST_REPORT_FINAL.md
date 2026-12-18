@@ -39,4 +39,6 @@ Không tác động tài khoản thật. D02–D04 chỉ xác nhận giao diện
 Các số đo lõi thấp hơn ngưỡng nhưng **chưa chứng minh đạt SLA đầu cuối**. Mục tiêu uptime 99,5% chưa đo. [Script](benchmark.mjs) và [log](evidence/benchmark.txt).
 
 ## Rủi ro mở
-Cần mã nguồn đúng bản đa loài, chạy build/test đầy đủ, đo tải thực tế và xác minh CI; không ghi PASS khi chưa chạy.
+Cần mã nguồn đúng bản đa loài, chạy build/test đầy đủ, đo tải thực tế; không ghi PASS khi chưa chạy. CI kiểm tra hồ sơ đã Passed ngày 18/12, không thay thế test/build ứng dụng.
+
+[Minh chứng CI kiểm tra hồ sơ](https://github.com/fossbk-spec/ktpmud-project/actions/runs/50222219528).

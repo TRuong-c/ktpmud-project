@@ -4,9 +4,11 @@ Nhóm 04 ghi nhận demo, xác thực có hash token/rate-limit/thu hồi phiên
 
 | Góp ý | Xử lý trong gói 18/12 | Trạng thái |
 |---|---|---|
-| CS-24 và cập nhật main | Đổi manifest; hướng dẫn đồng bộ upstream, PR #106 đã merge | Sửa local; chưa chạy CI sau push |
+| CS-24 và cập nhật main | Đổi manifest; hướng dẫn đồng bộ upstream, PR #106 đã merge | Đã cập nhật main, CI Passed ngày 18/12 |
 | JSON document và revision | ADR giải thích lợi/hại và lộ trình tách bảng | Đã tài liệu hóa |
 | RPC hợp đồng action | API.md + openapi.json mô tả contract và nhóm action | Đã bổ sung; cần kiểm chứng bằng HTTP |
 | Code nén và thư viện UI thừa | Giữ source nền, không xóa hàng loạt khi chưa build; ưu tiên patch an toàn | Một phần; cần lint/build |
 
-Nhóm 29 chưa cung cấp hoặc xác minh comment review **gửi cho nhóm khác** theo phân công. Không tự nhận đã review. Cần thực hiện review thật và thêm URL comment + commit xử lý ý kiến nếu có.
+Đã nhận review nhóm 04 và cập nhật các nội dung nêu trên. Nhóm cho biết đã qua giai đoạn review chéo; hồ sơ hiện chưa có URL xác minh nhận xét do nhóm 29 gửi cho nhóm khác. Không khẳng định đã thực hiện phần review gửi đi khi thiếu minh chứng; bổ sung URL nếu nhóm có.
+
+Kết quả [CI Passed ngày 18/12](https://github.com/fossbk-spec/ktpmud-project/actions/runs/50222219528).
