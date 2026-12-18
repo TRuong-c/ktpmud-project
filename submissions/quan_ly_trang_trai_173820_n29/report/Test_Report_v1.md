@@ -1,6 +1,6 @@
 # Test Report v1 — HaHa Farm
 
-**Nhóm:** `173820_n29` · **Slug:** `quan_ly_trang_trai` · **MSSV:** 202414241, 202414434, 202414422  
+**Nhóm:** `173820_n29` · **Slug:** `quan_ly_trang_trai` · **MSSV:** N29-A, N29-B, N29-C  
 **Ngày kiểm thử:** 30/11/2026 · **Đợt nộp:** Tuần 13 (theo thông báo của giảng viên)  
 **Phiên bản:** 2.3.2 (theo `src/package.json` trong gói nộp tuần 12).  
 **Demo:** https://ha-ha-farm.hahafarm29.workers.dev/

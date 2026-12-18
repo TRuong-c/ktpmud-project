@@ -107,7 +107,7 @@ test('edit and delete actions live inside record details',()=>{
 test('login offers protected sample-data editing',()=>{
  const source=readFileSync(new URL('./FarmApp.jsx',import.meta.url),'utf8');
  assert.match(source,/Chỉnh sửa dữ liệu mẫu/);
- assert.match(source,/farm29/);
+ assert.match(source,/Chỉnh sửa mẫu chỉ khả dụng khi có máy chủ xác thực/);
  assert.match(source,/sample-login/);
 });
 

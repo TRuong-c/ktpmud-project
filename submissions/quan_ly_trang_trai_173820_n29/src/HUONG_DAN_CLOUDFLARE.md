@@ -120,3 +120,6 @@ Bản Cloudflare dùng cơ sở dữ liệu D1 riêng nên dữ liệu cũ trên
 - **Thiếu CLOUDFLARE_D1_ID:** đặt lại biến `$env:CLOUDFLARE_D1_ID` trong đúng cửa sổ PowerShell hiện tại.
 - **D1_ERROR no such table:** chạy lại hai lệnh ở Bước 5.
 - **Tên Worker đã tồn tại:** đặt `$env:CLOUDFLARE_WORKER_NAME` thành tên khác, chạy lại `cloudflare:prepare`, rồi triển khai.
+
+### Bảo vệ chức năng chỉnh sửa mẫu (bản nộp)
+Chức năng đọc/dùng thử vẫn công khai. Chỉnh sửa mẫu dùng biến secret `SAMPLE_EDITOR_CODE` dài ít nhất 16 ký tự, cấu hình qua Cloudflare secret store; không có mã mặc định. Không đặt secret trong mã nguồn. Nếu chưa cấu hình, chỉnh sửa mẫu bị khóa; chạy local/demo bình thường không cần secret. Cần thay mã cũ ở môi trường triển khai và kiểm thử lại sau khi triển khai.
