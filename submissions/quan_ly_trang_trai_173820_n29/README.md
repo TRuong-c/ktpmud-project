@@ -62,3 +62,7 @@ Mã nhóm 173820_n29, thành viên A (phân tích/backend/frontend/sơ đồ), B
 Báo cáo bản công khai: [tóm tắt kỹ thuật](report/BAO_CAO_CUOI_KY.md). Báo cáo/slide/hướng dẫn gốc có nhận dạng hoặc tài khoản, chỉ nộp riêng cho giảng viên qua kênh hạn chế quyền; không commit nguyên bản. Các ảnh cũ là minh họa đã che, không phải kết quả kiểm thử cuối.
 
 [Slide trích lọc công khai](slides/SLIDE_TRICH_LOC_CONG_KHAI.pdf): trang kỹ thuật từ slide gốc (mục tiêu, yêu cầu, sơ đồ, kiến trúc); không phải slide bảo vệ đầy đủ. Kết quả khảo sát và kiểm thử mới nằm trong báo cáo cuối kỳ.
+## Final documents
+
+- [Báo cáo cuối kỳ (PDF)](report/BAO_CAO_CUOI_KY.pdf)
+- [Slide cuối kỳ (PDF)](slides/SLIDE_CUOI_KY.pdf)
